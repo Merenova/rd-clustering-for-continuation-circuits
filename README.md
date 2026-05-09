@@ -1,6 +1,6 @@
 # RD clustering Implementation
 
-## Paper Mapping
+## Core scripts
 
 - Stage 0: `0_preprocess/prepare_ambigqa_questions.py`
 - Stage 1: `1_data_preparation/format_ambigqa_questions.py`

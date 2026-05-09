@@ -1531,6 +1531,8 @@ def run_steering_sweep(
         result['mean_logit_r2'] = computed_metrics['mean_logit_r2']
     if 'mean_logit_corr' in computed_metrics:
         result['mean_logit_corr'] = computed_metrics['mean_logit_corr']
+    if 'mean_logit_spearman' in computed_metrics:
+        result['mean_logit_spearman'] = computed_metrics['mean_logit_spearman']
 
     if detailed_logs:
         result['detailed_logs'] = detailed_logs
